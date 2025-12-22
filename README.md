@@ -41,7 +41,7 @@ docker compose up -d
 4. Access Directus Admin Panel:
 http://localhost:8055
 
-5. Credentials: Use the ADMIN_EMAIL and ADMIN_PASSWORD defined in your docker-compose.yml.
+5. Credentials: Use the ADMIN_EMAIL and ADMIN_PASSWORD defined in your `docker-compose.yml`.
 
 > The Directus instance will connect automatically to the PostgreSQL database defined in docker-compose.yml.
 
@@ -219,3 +219,4 @@ This project demonstrates:
 - Clean schema design  
 - Defensive validation strategies  
 - Real-world backend reasoning
+
